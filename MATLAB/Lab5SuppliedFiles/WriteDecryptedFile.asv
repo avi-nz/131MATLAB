@@ -1,0 +1,4 @@
+function outputFile = WriteDecryptedFile(outputFilename, encryptedMessages, decryptedMessages)
+
+fileID = fopen("homework.txt", "w");
+end

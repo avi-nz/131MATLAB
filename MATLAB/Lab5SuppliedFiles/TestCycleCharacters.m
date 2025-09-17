@@ -1,0 +1,1 @@
+CycleCharacters('I love MATLAB', 10)

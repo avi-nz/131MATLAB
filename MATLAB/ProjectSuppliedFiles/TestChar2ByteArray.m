@@ -1,0 +1,1 @@
+ b = Char2ByteArray('!')

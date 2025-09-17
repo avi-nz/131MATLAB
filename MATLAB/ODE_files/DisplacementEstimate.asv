@@ -1,0 +1,6 @@
+function [t, s, v] = DisplacementEstimate(tf)
+
+[t, v] = ode45(@RocketDerivative, , 0);
+
+s = cumtrapz(t, v);
+end
